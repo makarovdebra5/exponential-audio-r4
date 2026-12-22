@@ -62,3 +62,4 @@ Set the low cut in the parametric EQ before you audition any algorithm. It is th
 Exponential Audio and R4 are trademarks of their respective owner. This page is an independent write-up and is not affiliated with or endorsed by the vendor. Product behavior may differ across versions and host applications.
 
 <!-- m:02b41621d1 -->
+
